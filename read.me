@@ -1,0 +1,87 @@
+Jogo de Aventura: A Purificação do Santuário Profanado
+é um jogo de aventura em texto desenvolvido para a disciplina de Programação Orientada a Objetos. O projeto foi construído em JavaScript utilizando um framework base fornecido, com foco nos conceitos de herança, encapsulamento e polimorfismo.
+
+Autor: Felipe Englert Fichtner
+
+Descrição do Jogo
+O jogador assume o papel de um Peregrino em uma missão para purificar um santuário antigo e corrompido. Para isso, é preciso explorar o ambiente, encontrar ferramentas, desvendar enigmas e coletar três relíquias sagradas para realizar o ritual de purificação.
+
+Instruções de Instalação e Execução
+Pré-requisitos
+Node.js
+
+Instalação
+Abra um terminal na pasta raiz do projeto (a pasta que contém o arquivo package.json).
+
+
+
+para iniciar o jogo:
+
+Bash
+
+node index.js
+
+Lista de Comandos
+Aqui estão todos os comandos que o jogador pode utilizar na Fase 2:
+
+pega <ferramenta>	Pega uma ferramenta que está na sala atual e a guarda na mochila.
+
+usa <ferramenta> <alvo>	Usa uma ferramenta da mochila em um alvo. O alvo pode ser um objeto na sala ou outra ferramenta.
+
+sai <nome_da_sala>	Move o jogador para uma sala conectada. O nome da sala deve ser digitado exatamente como aparece na lista de "Portas".
+
+inventario	Mostra a lista de ferramentas na mochila e sua capacidade.
+
+largar <ferramenta>	Tira uma ferramenta da mochila e a deixa na sala atual para liberar espaço.
+fim	fim	Encerra o jogo.
+
+
+
+
+
+Para testar a funcionalidade completa do jogo, siga a sequência de comandos abaixo:
+
+No AtrioDeEntrada, pegue a tocha: pega tocha
+
+Mova-se para o salão: sai SalaoDosMurais
+
+Pegue a pederneira: pega pederneira
+
+Acenda a tocha: usa pederneira tocha
+
+Vá para a sala escura: sai ClaustroInundado
+
+Pegue o pé de cabra: pega pedecabra
+
+Volte para o salão: sai SalaoDosMurais
+
+Use o pé de cabra no mural: usa pedecabra muraloco
+
+Pegue a primeira relíquia: pega simbolodosol
+
+largue a pederneira: largar pederneira
+
+Pegue o talismã (mochila ficará cheia): pega talisma
+
+Vá para a cripta: sai CriptaDosGuardioes
+
+Use o pé de cabra no sarcófago de pedra: usa pedecabra sarcofagodepedra
+
+Libere espaço na mochila: largar tocha
+Libere espaço na mochila: largar pedecabra
+
+Pegue a chave da biblioteca: pega chavedabiblioteca
+
+Pegue a segunda relíquia: pega calicedaclareza
+
+Volte para o salão: sai SalaoDosMurais
+
+Use a chave para destrancar a porta: usa chavedabiblioteca portadabiblioteca
+
+Entre na biblioteca: sai BibliotecaProibida
+
+Use o talismã para pegar o tomo (o talismã será consumido): usa talisma tomodosinos
+
+Vá para a sala final: sai AltarCentral
+
+Realize o ritual para vencer o jogo: usa asreliquias altar
